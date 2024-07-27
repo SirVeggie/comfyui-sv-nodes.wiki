@@ -64,3 +64,9 @@ Two equivalent workflows:
 
 ![value_reuse](https://github.com/SirVeggie/comfyui-sv-nodes/blob/master/flow_examples/value_reuse.png?raw=true)
 ![manual_cache2](https://github.com/SirVeggie/comfyui-sv-nodes/blob/master/flow_examples/manual_cache2.png?raw=true)
+
+## More
+
+With the [subnodes](https://github.com/vivax3794/ComfyUI-Sub-Nodes) extension and this repo, you can make recursive subgraphs.
+
+![recursion](https://github.com/SirVeggie/comfyui-sv-nodes/blob/master/flow_examples/recursion.png?raw=true)
