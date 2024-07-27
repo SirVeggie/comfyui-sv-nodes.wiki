@@ -1,5 +1,3 @@
-# Flow Documentation
-
 On this page you can find documentation on how to use the flow nodes (provided that you have replaced your execution.py with the custom version [here](https://github.com/SirVeggie/comfyui-flow-control))
 
 ## Blocking
