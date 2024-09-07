@@ -1,5 +1,7 @@
 On this page you can find documentation on how to use the flow nodes (provided that you have replaced your execution.py with the custom version [here](https://github.com/SirVeggie/comfyui-flow-control))
 
+This wiki is out of date. :)
+
 ## Blocking
 
 `Simple Block` will block all nodes after it from executing. However, it will not block the nodes before it from executing. In the following images, nodes circled with red are blocked.
